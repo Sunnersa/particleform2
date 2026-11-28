@@ -1,0 +1,9 @@
+{
+  "key.particleform.cycle": "Cycle Form",
+  "key.particleform.disguise": "Disguise As Targeted Block",
+  "key.categories.particleform": "Particle Form",
+  "particleform.form.human": "Human form",
+  "particleform.form.swarm": "Swarm form",
+  "particleform.form.cube": "Cube form",
+  "particleform.form.disguised": "Disguised: %s"
+}

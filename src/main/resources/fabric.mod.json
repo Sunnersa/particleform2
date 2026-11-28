@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "particleform",
+  "version": "${version}",
+  "name": "Particle Form",
+  "description": "Turn yourself into a swarm of particles, a particle cube, or disguise as any block.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.example.particleform.ParticleForm"],
+    "client": ["com.example.particleform.client.ParticleFormClient"]
+  },
+  "mixins": [
+    { "config": "particleform.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
